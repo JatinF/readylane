@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="640" viewBox="0 0 1400 640" font-family="'Segoe Print', 'Comic Sans MS', 'Chalkboard SE', 'Comic Neue', cursive" role="img" aria-label="Readylane: a release gate that survives a restart">
+<title>Readylane: a release gate that survives a restart</title>
+<rect x="0" y="0" width="1400" height="640" rx="14" fill="#fffdf8"/>
+<path d="M39.0,99.1 Q699.9,96.7 1360.7,99.7 M38.7,99.0 Q699.6,96.6 1360.5,99.1 M1359.2,97.7 Q1359.5,163.6 1360.3,229.4 M1359.8,99.3 Q1360.0,164.3 1359.0,229.2 M1360.2,225.8 Q699.5,224.7 38.8,225.3 M1360.3,225.2 Q699.4,226.5 38.6,224.2 M39.6,228.0 Q40.7,162.9 39.9,97.8 M40.4,227.3 Q41.5,162.8 40.2,98.3" fill="none" stroke="#868e96" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 7" opacity="0.9"/>
+<text x="54.0" y="120.0" font-size="17" text-anchor="start" dominant-baseline="central" fill="#868e96" font-weight="600">Callers (bearer tokens)</text>
+<polygon points="350.9,139.2 681.9,138.5 679.7,208.1 348.6,207.1" fill="#ffffff"/>
+<path d="M350.4,140.2 Q517.0,141.0 683.5,139.6 M350.1,140.2 Q516.3,143.1 682.6,140.7 M679.0,138.5 Q679.1,174.7 680.3,210.9 M679.5,137.9 Q680.0,173.3 680.4,208.7 M679.7,207.7 Q514.2,207.8 348.7,206.6 M681.5,206.2 Q515.5,204.4 349.4,207.2 M349.5,210.2 Q350.4,173.8 349.7,137.4 M349.2,209.7 Q349.3,172.8 349.4,136.0" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<text x="515.0" y="162.2" font-size="16" text-anchor="middle" dominant-baseline="central" fill="#1e1e1e" font-weight="600">Lead</text>
+<text x="515.0" y="186.8" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#3c4043" font-weight="400">SYN-USER-LEAD</text>
+<polygon points="720.4,139.1 1048.0,139.7 1049.5,207.4 721.8,207.9" fill="#ffffff"/>
+<path d="M718.3,139.0 Q885.8,142.1 1053.3,140.6 M718.6,139.8 Q885.4,140.3 1052.2,139.1 M1049.4,139.0 Q1050.3,172.7 1049.6,206.4 M1049.2,138.9 Q1048.9,172.6 1049.7,206.3 M1051.9,206.8 Q885.5,204.4 719.1,206.3 M1053.5,207.0 Q886.5,209.0 719.4,206.2 M720.7,207.7 Q719.9,173.8 719.0,139.9 M719.2,208.6 Q719.9,173.8 719.0,139.0" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<text x="885.0" y="162.2" font-size="16" text-anchor="middle" dominant-baseline="central" fill="#1e1e1e" font-weight="600">Approver</text>
+<text x="885.0" y="186.8" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#3c4043" font-weight="400">SYN-USER-APPROVER</text>
+<path d="M36.0,276.8 Q699.0,277.5 1362.1,277.7 M37.2,276.7 Q699.7,280.2 1362.2,277.8 M1360.7,274.2 Q1360.6,348.2 1359.4,422.1 M1359.0,272.7 Q1358.6,347.1 1359.5,421.6 M1364.8,420.0 Q702.0,420.9 39.2,418.6 M1363.2,418.2 Q700.4,416.3 37.6,419.2 M40.3,422.9 Q41.2,349.2 39.1,275.6 M40.6,422.8 Q41.3,348.6 40.0,274.5" fill="none" stroke="#1c6dd0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 7" opacity="0.9"/>
+<text x="54.0" y="297.1" font-size="17" text-anchor="start" dominant-baseline="central" fill="#1c6dd0" font-weight="600">Release gate on 127.0.0.1:8080</text>
+<polygon points="57.3,318.3 350.9,316.7 348.6,402.7 58.9,399.6" fill="#d6e6fb"/>
+<path d="M58.4,317.8 Q203.6,320.7 348.8,317.8 M57.8,316.8 Q203.8,313.6 349.7,316.3 M349.1,314.2 Q348.3,359.2 348.9,404.3 M348.4,312.7 Q348.3,357.8 348.5,402.9 M349.2,401.8 Q202.6,400.8 56.0,400.8 M350.9,400.7 Q204.1,400.6 57.2,400.9 M57.9,402.3 Q56.7,360.0 56.9,317.7 M57.9,403.5 Q58.1,360.1 58.1,316.7" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<text x="203.5" y="359.0" font-size="16" text-anchor="middle" dominant-baseline="central" fill="#1e1e1e" font-weight="600">POST /v1/changes</text>
+<polygon points="389.2,318.3 678.4,317.4 679.0,400.0 390.1,400.9" fill="#d6e6fb"/>
+<path d="M387.7,317.0 Q535.5,317.1 683.3,317.1 M387.2,317.0 Q535.1,319.7 683.1,317.1 M681.0,313.8 Q679.8,359.6 680.1,405.4 M679.2,313.5 Q680.1,358.5 679.9,403.4 M680.9,401.8 Q533.2,400.6 385.6,401.4 M679.5,401.7 Q533.4,398.3 387.4,400.3 M390.1,403.2 Q389.2,359.1 388.3,315.0 M388.6,401.8 Q387.6,358.7 388.6,315.7" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<text x="534.5" y="339.4" font-size="16" text-anchor="middle" dominant-baseline="central" fill="#1e1e1e" font-weight="600">verify</text>
+<text x="534.5" y="363.9" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#3c4043" font-weight="400">SHA-256 + byte length</text>
+<text x="534.5" y="380.6" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#3c4043" font-weight="400">not the artifact text</text>
+<polygon points="720.2,316.9 1009.1,316.4 1011.5,400.9 718.3,402.8" fill="#d6e6fb"/>
+<path d="M716.0,316.6 Q864.9,315.8 1013.9,317.7 M716.0,316.9 Q865.9,315.9 1015.8,317.8 M1011.2,317.0 Q1010.2,360.3 1010.1,403.6 M1010.8,315.6 Q1010.8,360.2 1012.0,404.9 M1010.4,401.7 Q863.4,400.8 716.5,400.5 M1012.3,400.4 Q864.0,402.2 715.8,400.9 M719.0,400.7 Q719.8,358.4 719.6,316.0 M719.5,401.3 Q718.4,358.7 719.3,316.1" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<text x="865.5" y="359.0" font-size="16" text-anchor="middle" dominant-baseline="central" fill="#1e1e1e" font-weight="600">release</text>
+<polygon points="1050.0,315.2 1342.9,317.3 1340.8,400.8 1052.7,399.3" fill="#fde0cf"/>
+<path d="M1047.7,317.9 Q1195.6,318.6 1343.5,317.1 M1048.8,316.8 Q1196.6,318.0 1344.5,317.6 M1341.0,314.7 Q1341.5,358.7 1341.1,402.8 M1341.3,314.6 Q1341.6,358.8 1342.8,403.1 M1342.7,400.8 Q1196.0,402.2 1049.3,400.8 M1344.1,401.9 Q1197.1,398.3 1050.1,400.3 M1049.9,401.9 Q1049.8,358.8 1050.9,315.7 M1051.0,401.0 Q1050.5,357.9 1050.5,314.8" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<text x="1196.5" y="339.4" font-size="16" text-anchor="middle" dominant-baseline="central" fill="#1e1e1e" font-weight="600">decision</text>
+<text x="1196.5" y="363.9" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#3c4043" font-weight="400">approve or reject</text>
+<text x="1196.5" y="380.6" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#3c4043" font-weight="400">lead gets 403</text>
+<path d="M355.4,358.4 Q368.6,358.5 381.7,358.6 M356.0,359.3 Q369.1,359.4 382.2,359.3" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M370.2,364.5 Q376.3,361.6 382.4,358.7 M370.4,364.3 Q376.4,361.8 382.3,359.3" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M370.5,353.6 Q376.1,356.3 381.7,359.0 M370.6,353.6 Q376.4,356.4 382.3,359.1" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M687.2,359.3 Q699.9,358.7 712.6,358.4 M686.8,358.5 Q700.1,358.8 713.4,359.1" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M701.4,364.8 Q707.2,361.7 713.0,358.6 M701.5,364.7 Q707.2,361.8 713.0,359.1" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M701.5,353.1 Q707.1,356.0 712.6,358.8 M701.0,353.6 Q707.2,356.3 713.4,359.0" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M1018.0,359.2 Q1031.2,359.3 1044.4,359.2 M1017.4,358.5 Q1030.6,358.9 1043.7,359.3" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M1032.4,364.2 Q1038.0,361.5 1043.6,358.8 M1032.5,364.8 Q1038.1,361.9 1043.8,359.0" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M1032.3,353.0 Q1038.3,355.9 1044.3,358.7 M1032.7,352.9 Q1038.3,356.2 1044.0,359.3" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<polygon points="534.8,488.0 863.8,490.7 863.8,556.3 533.6,556.1" fill="#fdf0c4"/>
+<path d="M531.9,488.9 Q699.1,487.5 866.4,489.3 M532.1,488.8 Q698.3,488.3 864.5,487.8 M864.2,486.7 Q865.2,522.3 864.6,558.0 M865.6,487.8 Q864.5,523.0 864.2,558.1 M868.3,555.8 Q701.6,556.8 534.9,556.2 M868.4,555.5 Q700.6,553.3 532.8,555.1 M534.4,556.6 Q534.5,520.5 535.0,484.5 M536.0,558.0 Q536.6,521.7 535.7,485.4" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<text x="700.0" y="511.1" font-size="16" text-anchor="middle" dominant-baseline="central" fill="#1e1e1e" font-weight="600">SQLite file</text>
+<text x="700.0" y="535.7" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#3c4043" font-weight="400">decision kept across restart</text>
+<path d="M447.4,214.2 Q366.4,261.3 285.9,309.5 M446.8,214.5 Q366.9,263.2 285.8,309.8" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M293.1,298.9 Q289.4,304.5 285.6,310.0 M293.0,299.7 Q289.2,305.0 285.4,310.3" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M298.6,308.9 Q292.0,309.4 285.3,309.8 M298.9,309.0 Q292.1,309.7 285.4,310.5" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M953.1,213.6 Q1033.7,261.2 1114.0,309.6 M952.6,213.8 Q1032.8,262.9 1114.1,310.2" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M1101.7,308.9 Q1108.0,309.5 1114.3,310.1 M1101.3,308.6 Q1107.8,309.5 1114.2,310.5" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M1107.2,299.4 Q1111.0,304.6 1114.7,309.9 M1107.0,299.2 Q1110.6,304.9 1114.3,310.5" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M1048.5,407.2 Q935.1,443.4 822.6,482.2 M1048.0,408.0 Q934.8,443.5 822.6,481.7" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M832.9,473.2 Q828.3,477.4 823.6,481.7 M832.3,472.9 Q827.8,477.5 823.4,482.3" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M836.2,483.8 Q829.7,482.9 823.2,481.9 M836.3,483.4 Q830.0,482.7 823.6,482.0" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<text x="40.0" y="604.0" font-size="14" text-anchor="start" dominant-baseline="central" fill="#5f6368" font-weight="400">Container proof: the GitHub Actions image job runs the flow, replaces the container and reads the same database file. Runs as uid 10001.</text>
+<text x="36.0" y="36.0" font-size="26" text-anchor="start" dominant-baseline="central" fill="#1e1e1e" font-weight="700">Readylane: a release gate that survives a restart</text>
+<text x="36.0" y="66.0" font-size="14.5" text-anchor="start" dominant-baseline="central" fill="#5f6368" font-weight="400">A lead records an artifact digest and asks for release. A different approver decides. Customer cloud: not used.</text>
+</svg>

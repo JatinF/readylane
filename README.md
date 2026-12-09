@@ -62,13 +62,7 @@ bash scripts/container_smoke.sh
 
 ## Architecture
 
-```mermaid
-flowchart LR
-  caller[Caller]
-  gate[Release gate]
-  disk[SQLite file]
-  caller --> gate --> disk
-```
+![Readylane: lead and approver call the release gate on 127.0.0.1 (create, verify, release, decision), and SQLite keeps the decision across a restart.](docs/diagrams/sketch-architecture.svg)
 
 ## License
 
