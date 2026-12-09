@@ -4,8 +4,6 @@ Release-gate service you can start on a host. A lead records an artifact digest,
 
 Customer cloud: **not used**. This repository does not deploy to a cloud account. The workstation proof is a process listening on `127.0.0.1`. The container proof is the GitHub Actions `image` job, which builds the image, runs the flow, removes the container, and starts a new one on the same database file.
 
-The published ClaudeForge lab is unchanged.
-
 ## Run
 
 Python 3.12. The process exits 2 when a token, subject, or database path is missing. Tokens are not written to the log.
